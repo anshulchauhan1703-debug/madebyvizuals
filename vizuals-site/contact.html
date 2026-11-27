@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – VIZUALS</title>
+  <meta name="description" content="Get in touch with us for a free consultation and let's grow your brand together.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+  <section class="contact">
+
+    <!-- ===== LEFT: headline, text, socials, artwork ===== -->
+    <div class="contact-left">
+      <h1>Let's build something that <span class="mark">grows.</span></h1>
+      <svg class="h1-scribble" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C60 4, 140 6, 296 6" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>
+      <p class="contact-lead">Get in touch with us for a free consultation and let's grow your brand together.</p>
+
+      <!-- Social links are set in js/site-config.js -->
+      <div class="socials">
+        <a data-social="instagram" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r=".6" fill="currentColor"/></svg></a>
+        <a data-social="youtube" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 8.500v7l6-3.500z"/><rect x="2.500" y="5.500" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <a data-social="linkedin" href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="9.500" width="3.200" height="10"/><circle cx="5.600" cy="5.800" r="1.900"/><path d="M10 9.500h3v1.500c.6-1 1.800-1.800 3.500-1.800 3 0 3.700 2 3.700 4.600v5.700H17v-5c0-1.200 0-2.600-1.700-2.600S13.200 14 13.200 15v4.500H10z"/></svg></a>
+        <a data-social="x" href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.800 3h3L14.300 10.400 22 21h-6l-4.700-6.200L5.900 21h-3l7-8L2.500 3h6.200l4.300 5.700zM16.700 19.200h1.700L7.700 4.700H5.900z"/></svg></a>
+      </div>
+
+      <!-- Artwork: replace images/contact-phone.svg with your hand + phone image
+           (a transparent PNG works best) and update the src below. -->
+      <div class="contact-art" aria-hidden="true">
+        <svg class="blob" viewBox="0 0 160 220" fill="currentColor"><path d="M14 220 C-4 150 6 62 66 30 C98 14 112 48 102 80 C96 100 122 112 142 138 C166 168 156 206 122 220 Z"/></svg>
+        <img class="phone" src="images/contact-phone.svg" width="360" height="440" alt="">
+        <svg class="doodle d1" viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 24 L12 10 M18 24 L22 6 M32 24 L40 12"/></svg>
+        <svg class="doodle d2" viewBox="0 0 170 150" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="M150 8 L106 140 M150 8 L152 22"/><path d="M8 128 L20 104 L28 124 L36 96 L40 130"/></svg>
+      </div>
+    </div>
+
+    <span class="contact-divider" aria-hidden="true"></span>
+
+    <!-- ===== RIGHT: enquiry form ===== -->
+    <form class="form" id="enquiry-form">
+      <label class="sr-only" for="f-name">Your name</label>
+      <input class="field" id="f-name" name="name" type="text" placeholder="Your Name *" required autocomplete="name">
+
+      <label class="sr-only" for="f-email">Your email</label>
+      <input class="field" id="f-email" name="email" type="email" placeholder="Your Email *" required autocomplete="email">
+
+      <label class="sr-only" for="f-business">Your business or clinic name</label>
+      <input class="field" id="f-business" name="business" type="text" placeholder="Your Business / Clinic Name" autocomplete="organization">
+
+      <label class="sr-only" for="f-message">Your message</label>
+      <textarea class="field" id="f-message" name="message" placeholder="Your Message *" required></textarea>
+
+      <button class="btn btn-dark" type="submit">Send enquiry →</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/site-config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
